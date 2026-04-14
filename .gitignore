@@ -31,6 +31,12 @@ yarn-error.log*
 # vercel
 .vercel
 
+# logs
+/logs
+
+# crawlee runtime storage (request queues, key-value stores — generated at runtime)
+/storage
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
